@@ -1,20 +1,25 @@
-### TP-INTEGRADOR-INFORMATICA-II
-Máquina de Estados
-El objetivo de este proyecto es controlar la apertura, cierre y posición de resguardo de una persiana motorizada de manera completamente automática, adaptando su altura en función de la intensidad de la luz solar medida en tiempo real.
+# TP INTEGRADOR INFORMATICA II #
+Profesor: Damián Corbalán\
+Alumno: Martín Liberto\
+Comisión: 2°12
 
-El sistema monitorea constantemente las condiciones de iluminación ambiental para:
+## 1. Memoria Descriptiva ##
+El objetivo de este proyecto es controlar la apertura, cierre y posición de resguardo de una persiana motorizada de manera completamente automática, adaptando su altura en función de la intensidad de la luz solar medida en tiempo real. El sistema monitorea constantemente las condiciones de iluminación ambiental para:
 
-Cerrar la persiana por completo cuando la luz solar es muy baja (por ejemplo, al anochecer, de noche o en días muy oscuros), resguardando la privacidad y el aislamiento térmico.
+• Cerrar la persiana por completo cuando la luz solar es muy baja (por ejemplo, al anochecer, de noche o en días muy oscuros), resguardando la privacidad y el aislamiento térmico.
 
-Colocar la persiana en posición intermedia (90°) cuando la intensidad lumínica es moderada, permitiendo un balance ideal entre iluminación natural y sombra.
+• Colocar la persiana en posición intermedia (90°) cuando la intensidad lumínica es moderada, permitiendo un balance ideal entre iluminación natural y sombra.
 
-Abrir la persiana por completo (180°) cuando se detecta alta luminosidad solar, maximizando el aprovechamiento de la luz natural diurna.
+• Abrir la persiana por completo (180°) cuando se detecta alta luminosidad solar, maximizando el aprovechamiento de la luz natural diurna.
 
-Asegurar un comportamiento modular y estable, evitando movimientos erráticos mediante umbrales calibrados y un ciclo ordenado de lectura-acción.
+• Asegurar un comportamiento modular y estable, evitando movimientos erráticos mediante umbrales calibrados y un ciclo ordenado de lectura-acción.
 
 La lógica está organizada mediante una Máquina de Estados Finitos (FSM) implementada con punteros a función sobre un arreglo de estados (maquina[]), lo que hace que el flujo sea ordenado, modular, eficiente y fácil de mantener, tal como lo exige la cátedra de Informática II.
 
-3. ¿Cómo funciona la Máquina de Estados?
+## 2. Máquina de Estados ##
+
+
+## 3. ¿Cómo funciona la Máquina de Estados? ##
 El comportamiento del sistema se divide en 5 estados definidos según la intensidad de la luz solar y la configuración inicial:
 
 0. INICIO (INICIO):
