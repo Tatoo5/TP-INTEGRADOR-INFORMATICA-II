@@ -14,9 +14,10 @@ El objetivo de este proyecto es controlar la apertura, cierre y posición de res
 
 • Asegurar un comportamiento modular y estable, evitando movimientos erráticos mediante umbrales calibrados y un ciclo ordenado de lectura-acción.
 
-La lógica está organizada mediante una Máquina de Estados Finitos (FSM) implementada con punteros a función sobre un arreglo de estados (maquina[]), lo que hace que el flujo sea ordenado, modular, eficiente y fácil de mantener, tal como lo exige la cátedra de Informática II.
+La lógica está organizada mediante una Máquina de Estados Finitos (FSM) implementada con punteros a función sobre un arreglo de estados, lo que hace que el flujo sea ordenado, modular, eficiente y fácil de mantener.
 
 ## 2. Máquina de Estados ##
+<img width="1137" height="864" alt="FSM INFO 2" src="https://github.com/user-attachments/assets/7b409d79-3c41-4c8e-88a4-7aa4185d2da2" />
 
 
 ## 3. ¿Cómo funciona la Máquina de Estados? ##
