@@ -45,5 +45,7 @@ Se ejecuta f_intermedia(). El servomotor posiciona la persiana a media altura (c
 Se ejecuta f_abierta(). Comanda al servomotor a la apertura máxima (config->motor.write(config->posicionAbierta), equivalente a 180°). Tras ajustar el ángulo, retorna de inmediato al estado LECTURA.
 
 ## 4. Simulación ##
-https://github.com/user-attachments/assets/335fd0cd-8599-4699-96aa-78fc6d2440c3
+https://github.com/user-attachments/assets/919d0502-bb65-4585-bc34-d6e07ac80d00
+
+
 
